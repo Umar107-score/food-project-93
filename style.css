@@ -1,0 +1,109 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.n{
+    width: 647px;
+    height: 663px;
+}
+
+.container{
+    
+    height: 770px;
+    left: 325px;
+    top: 1245px;
+
+}
+
+.hegg {
+display: flex;
+justify-content: space-between;
+margin-top: 100px;
+}
+
+.f{
+    width: 377px;
+    height: 110px;
+    list-style-type: none;
+    text-decoration: none;
+    color: #069315;
+    flex-direction: column;
+    margin-top: 12px;
+}
+
+.k{
+    width: 377px;
+    height: 110px;
+    list-style-type: none;
+    text-decoration: none;
+    color: #1A1A1A;
+    font-size: 40px;
+    font-weight: 600;
+
+}
+
+.p{
+    top: 400px;
+    margin-top: 24px;
+    color: #5A5A5A;
+}
+
+.b{
+    top: 16px;
+    margin-top: 16px;
+
+}
+
+.button{
+    background-color: #069315;
+    width: 166px;
+    height: 55px;
+    border-radius: 6px;
+    color: #ffffff;
+    border: 1px solid #069315;
+    top: 16px;
+    margin-top: 40px;
+    cursor: pointer;
+}
+
+.q{
+    width: 319px;
+    height: 382px;
+    margin-left: 350px;
+}
+
+.z{
+    height: 665px;
+    width: 665px;
+    margin-bottom: 1000px;
+    margin-left: -550px;
+    position: absolute;
+
+}
+
+.image{
+    width: 213px;
+    height: 215px;
+    position: absolute;
+    left: 630px;
+    bottom: 210px;
+    margin-bottom: 1200;
+   
+}
+
+.img{
+    width: 152px;
+    height: 152px;
+    position: absolute;
+    margin-top: 500px;
+    left: 550px;
+}
+
+.li{
+    width: 170px;
+    height: 114px;
+    position: absolute;
+    left: 550px;
+}
